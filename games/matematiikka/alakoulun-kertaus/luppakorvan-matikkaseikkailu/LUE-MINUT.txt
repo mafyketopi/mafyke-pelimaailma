@@ -1,0 +1,25 @@
+LUPPAKORVAN MATIKKASEIKKAILU – 2. luokka
+
+KÄYNNISTÄMINEN
+1. Pura ZIP-tiedosto.
+2. Avaa index.html selaimeen. Assets-kansion tulee olla samassa kansiossa.
+   Peli ei tarvitse verkkoyhteyttä, kirjautumista tai palvelinta.
+3. Valitse yksi 12 kentästä. Kentissä on 24 vaihtuvaa tehtävää.
+
+PELISÄÄNNÖT
+- 5 sekunnin lähtölaskenta ennen ensimmäistä tehtävää.
+- 15 sekuntia tehtävää kohti.
+- Oikeasta vastauksesta jäljellä oleva aika siirtyy seuraavaan
+  tehtävään, jonka oma 15 sekunnin aika lisätään aikapankkiin.
+- Väärä vastaus tai ajan päättyminen nollaa pankin, mutta peli jatkuu.
+- Numerovastaukset: näppäimistö, kosketusnäppäimet ja Enter/Vastaa.
+- Monivalinnat: kosketus/hiiri tai näppäimet 1–4.
+- Peli näyttää tuloksen ja virheet; ennätykset tallentuvat selaimeen.
+
+GITHUB PAGES
+Kopioi kokonainen luppakorvan-matikkaseikkailu-kansio pelisivustoon.
+Älä yhdistä tämän kansion assets-kansiota toisen pelin assets-kansioon.
+Linkitä uuden kansion index.html-tiedostoon.
+
+Alkuperäisen Luppakorvan kertolaskupelin hahmokuva, tausta ja
+äänitehosteet on säilytetty sellaisinaan.
